@@ -1,19 +1,30 @@
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/hero-dark.svg"><img src="assets/en/hero-light.svg" width="100%" alt="Konstantin Suprun · Python developer · LLM · ML"></picture>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/header-dark.svg"><img src="assets/en/header-light.svg" width="100%" alt="Konstantin Suprun · Python developer · LLM · ML"></picture>
 </p>
 
-<p align="center"><a href="https://t.me/sprkon">Telegram</a> &nbsp;·&nbsp; <b>English</b> &nbsp;·&nbsp; <a href="https://github.com/a3v4r/a3v4r/blob/main/README.ru.md">Русский</a></p>
+<p><a href="https://t.me/sprkon">Telegram</a> &nbsp;·&nbsp; <b>English</b> &nbsp;·&nbsp; <a href="https://github.com/a3v4r/a3v4r/blob/main/README.ru.md">Русский</a></p>
 
 ### Hackathons & competitions
 
-<p align="center">
-<a href="https://github.com/a3v4r/smetchik"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/event-1-dark.svg"><img src="assets/en/event-1-light.svg" width="33.33%" alt="YooKassa MCP hackathon, Finalist"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/event-2-dark.svg"><img src="assets/en/event-2-light.svg" width="33.33%" alt="Innostage Student Cyber Battle, Finalist"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/event-3-dark.svg"><img src="assets/en/event-3-light.svg" width="33.33%" alt="T1.GenII AI Olympiad, Finalist"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/event-4-dark.svg"><img src="assets/en/event-4-light.svg" width="33.33%" alt="Avito ML Cup 2026, Team of 3"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/event-5-dark.svg"><img src="assets/en/event-5-light.svg" width="33.33%" alt="Expedition Data Science, Team of 2"></picture><a href="https://github.com/a3v4r/GPTHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/event-6-dark.svg"><img src="assets/en/event-6-light.svg" width="33.33%" alt="True Tech Hack 2026, Team"></picture></a>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/timeline-dark.svg"><img src="assets/en/timeline-light.svg" width="100%" alt="Hackathons &amp; competitions"></picture>
 </p>
+
+<sub>Code: <a href="https://github.com/a3v4r/smetchik">Smetchik</a> · <a href="https://github.com/a3v4r/GPTHub">GPTHub</a></sub>
 
 ### Projects
 
-<p align="center">
-<a href="https://github.com/a3v4r/Animoon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-animoon-dark.svg"><img src="assets/en/project-animoon-light.svg" width="33.33%" alt="Animoon"></picture></a><a href="https://github.com/a3v4r/Matchdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-matchdesk-dark.svg"><img src="assets/en/project-matchdesk-light.svg" width="33.33%" alt="Matchdesk"></picture></a><a href="https://github.com/a3v4r/cs2_predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-cs2-predictor-dark.svg"><img src="assets/en/project-cs2-predictor-light.svg" width="33.33%" alt="cs2_predictor"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-fastapi-dark.svg"><img src="assets/en/project-fastapi-light.svg" width="50%" alt="FastAPI Production"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-aikor-dark.svg"><img src="assets/en/project-aikor-light.svg" width="50%" alt="Aikor"></picture>
+<p>
+<a href="https://github.com/a3v4r/Animoon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-animoon-dark.svg"><img src="assets/en/project-animoon-light.svg" width="100%" alt="Animoon"></picture></a>
+<a href="https://github.com/a3v4r/Matchdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-matchdesk-dark.svg"><img src="assets/en/project-matchdesk-light.svg" width="100%" alt="Matchdesk"></picture></a>
+<a href="https://github.com/a3v4r/cs2_predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-cs2-predictor-dark.svg"><img src="assets/en/project-cs2-predictor-light.svg" width="100%" alt="cs2_predictor"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-fastapi-dark.svg"><img src="assets/en/project-fastapi-light.svg" width="100%" alt="FastAPI Production"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-aikor-dark.svg"><img src="assets/en/project-aikor-light.svg" width="100%" alt="Aikor"></picture>
+</p>
+
+### Stack
+
+<p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/stack-dark.svg"><img src="assets/en/stack-light.svg" width="100%" alt="Stack: Python, FastAPI, PostgreSQL, Docker, nginx, GitHub Actions, Linux, PyTorch, LightGBM, pandas, NumPy, RAG, Qdrant"></picture>
 </p>
 

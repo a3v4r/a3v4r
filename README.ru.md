@@ -1,19 +1,30 @@
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/hero-dark.svg"><img src="assets/ru/hero-light.svg" width="100%" alt="Константин Супрун · Python-разработчик · LLM · ML"></picture>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/header-dark.svg"><img src="assets/ru/header-light.svg" width="100%" alt="Константин Супрун · Python-разработчик · LLM · ML"></picture>
 </p>
 
-<p align="center"><a href="https://t.me/sprkon">Telegram</a> &nbsp;·&nbsp; <a href="https://github.com/a3v4r">English</a> &nbsp;·&nbsp; <b>Русский</b></p>
+<p><a href="https://t.me/sprkon">Telegram</a> &nbsp;·&nbsp; <a href="https://github.com/a3v4r">English</a> &nbsp;·&nbsp; <b>Русский</b></p>
 
 ### Хакатоны и соревнования
 
-<p align="center">
-<a href="https://github.com/a3v4r/smetchik"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/event-1-dark.svg"><img src="assets/ru/event-1-light.svg" width="33.33%" alt="Хакатон ЮKassa по MCP, Финалист"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/event-2-dark.svg"><img src="assets/ru/event-2-light.svg" width="33.33%" alt="Студенческая кибербитва Innostage, Финалист"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/event-3-dark.svg"><img src="assets/ru/event-3-light.svg" width="33.33%" alt="Олимпиада по ИИ «Т1.ГенИИ», Финалист"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/event-4-dark.svg"><img src="assets/ru/event-4-light.svg" width="33.33%" alt="Avito ML Cup 2026, Команда из 3"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/event-5-dark.svg"><img src="assets/ru/event-5-light.svg" width="33.33%" alt="Экспедиция Data Science, Команда из 2"></picture><a href="https://github.com/a3v4r/GPTHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/event-6-dark.svg"><img src="assets/ru/event-6-light.svg" width="33.33%" alt="True Tech Hack 2026, Команда"></picture></a>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/timeline-dark.svg"><img src="assets/ru/timeline-light.svg" width="100%" alt="Хакатоны и соревнования"></picture>
 </p>
+
+<sub>Код: <a href="https://github.com/a3v4r/smetchik">Сметчик</a> · <a href="https://github.com/a3v4r/GPTHub">GPTHub</a></sub>
 
 ### Проекты
 
-<p align="center">
-<a href="https://github.com/a3v4r/Animoon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/project-animoon-dark.svg"><img src="assets/ru/project-animoon-light.svg" width="33.33%" alt="Animoon"></picture></a><a href="https://github.com/a3v4r/Matchdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/project-matchdesk-dark.svg"><img src="assets/ru/project-matchdesk-light.svg" width="33.33%" alt="Matchdesk"></picture></a><a href="https://github.com/a3v4r/cs2_predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/project-cs2-predictor-dark.svg"><img src="assets/ru/project-cs2-predictor-light.svg" width="33.33%" alt="cs2_predictor"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/project-fastapi-dark.svg"><img src="assets/ru/project-fastapi-light.svg" width="50%" alt="Прод для FastAPI-бэкенда"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/project-aikor-dark.svg"><img src="assets/ru/project-aikor-light.svg" width="50%" alt="Aikor"></picture>
+<p>
+<a href="https://github.com/a3v4r/Animoon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/project-animoon-dark.svg"><img src="assets/ru/project-animoon-light.svg" width="100%" alt="Animoon"></picture></a>
+<a href="https://github.com/a3v4r/Matchdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/project-matchdesk-dark.svg"><img src="assets/ru/project-matchdesk-light.svg" width="100%" alt="Matchdesk"></picture></a>
+<a href="https://github.com/a3v4r/cs2_predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/project-cs2-predictor-dark.svg"><img src="assets/ru/project-cs2-predictor-light.svg" width="100%" alt="cs2_predictor"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/project-fastapi-dark.svg"><img src="assets/ru/project-fastapi-light.svg" width="100%" alt="Прод для FastAPI-бэкенда"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/project-aikor-dark.svg"><img src="assets/ru/project-aikor-light.svg" width="100%" alt="Aikor"></picture>
+</p>
+
+### Стек
+
+<p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/stack-dark.svg"><img src="assets/ru/stack-light.svg" width="100%" alt="Стек: Python, FastAPI, PostgreSQL, Docker, nginx, GitHub Actions, Linux, PyTorch, LightGBM, pandas, NumPy, RAG, Qdrant"></picture>
 </p>
 
