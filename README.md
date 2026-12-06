@@ -94,6 +94,8 @@
 **[GPTHub](https://github.com/a3v4r/GPTHub)** &nbsp;·&nbsp; True Tech Hack 2026
 > Single OpenWebUI interface to multiple models and tools for employees · **Python + Docker**
 
+---
+
 ## Competitions
 
 - **YooKassa "Payment Agentization with MCP" hackathon** · finalist, December 2026 · 15 finalists per track out of 201 projects, project: Smetchik above
