@@ -98,6 +98,9 @@
 **Aikor** &nbsp;·&nbsp; Свой проект, код закрыт
 > ИИ-поиск и чат по документам компании на локальной LLM, без интернета · **RAG + Qdrant** · Доступ по отделам, аудит действий пользователей, бэкапы всех хранилищ · Загрузка документов ускорена в 30 раз
 
+**[Animoon](https://github.com/a3v4r/Animoon)** &nbsp;·&nbsp; Неофициальный клиент AniLiberty, свой проект
+> Приложение для Windows, Linux, macOS, Android и Android TV · **Tauri 2 + Vue 3 + TypeScript** · Совместный просмотр с чатом и друзьями на Yandex Cloud (Functions, WebSocket, YDB) · Автообновление и сборки под все платформы в CI
+
 **[Matchdesk](https://github.com/a3v4r/Matchdesk)** &nbsp;·&nbsp; Панель для LAN-турниров по CS2
 > Сервер CS2, плагины и матчи управляются из браузера · **TypeScript + Next.js** · RCON · На этом наборе провели турнир в университете
 
