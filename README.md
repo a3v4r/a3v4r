@@ -68,19 +68,32 @@
 
 ---
 
-## Projects
+## Hackathons & Competitions
 
 **[Smetchik](https://github.com/a3v4r/smetchik)** &nbsp;·&nbsp; Finalist, YooKassa "Payment Agentization with MCP" hackathon, December 2026
 > AI agent in Telegram for service businesses whose estimate changes mid-job · The contractor reports changes by text or voice, the agent checks them against the price list, gets the client's consent and, via **YooKassa MCP**, issues a top-up payment or a refund with a fiscal receipt · Integrator track: 15 finalists out of 201 projects across two tracks · **Python, aiogram, GigaChat, Whisper, SQLite**
-
-**FastAPI Production** &nbsp;·&nbsp; Client project, code is private
-> 2 app servers behind nginx · **PostgreSQL + PostGIS** · Zero-downtime deploys via GitHub Actions · Backups with ≤5 min data loss · Load test: 80 RPS at 0.03% errors · Server killed under load: 2 errors out of 38,000 requests
 
 **Avito ML Cup 2026** &nbsp;·&nbsp; Personalized feed ranking, team
 > NDCG ranking · **LightGBM ranker + PyTorch sequence models** · My part: user-history networks and TabM, fed into the ranker and the final blend · Code goes public after the final
 
 **Expedition Data Science** &nbsp;·&nbsp; Archaeological sites on satellite imagery, team
 > Detection of hillforts and burial mounds on satellite and aerial images · **PyTorch** · Computer vision
+
+**[GPTHub](https://github.com/a3v4r/GPTHub)** &nbsp;·&nbsp; True Tech Hack 2026
+> Single OpenWebUI interface to multiple models and tools for employees · **Python + Docker**
+
+**All-Russian Student Cyber Battle by Innostage** &nbsp;·&nbsp; Finalist, October 2026, team
+> Attacking side (**Red Team**) · On-site final at Kazan Digital Week
+
+**T1.GenII AI Olympiad** &nbsp;·&nbsp; Finalist, spring 2025
+> National AI olympiad by T1 · 50 finalists out of 2,500+ participants · On-site final in Dolgoprudny: algorithmic problems and **machine learning** tasks
+
+---
+
+## Projects
+
+**FastAPI Production** &nbsp;·&nbsp; Client project, code is private
+> 2 app servers behind nginx · **PostgreSQL + PostGIS** · Zero-downtime deploys via GitHub Actions · Backups with ≤5 min data loss · Load test: 80 RPS at 0.03% errors · Server killed under load: 2 errors out of 38,000 requests
 
 **Aikor** &nbsp;·&nbsp; Own project, private
 > AI search and chat over company documents on a local LLM, fully offline · **RAG + Qdrant** · Per-department access, user audit log, backups of every store · Document ingest sped up 30x
@@ -90,17 +103,6 @@
 
 **[cs2_predictor](https://github.com/a3v4r/cs2_predictor)** &nbsp;·&nbsp; CS2 match outcome prediction
 > ID3, C4.5 and CART written from scratch in **NumPy** · Compared against library models · Tests included
-
-**[GPTHub](https://github.com/a3v4r/GPTHub)** &nbsp;·&nbsp; True Tech Hack 2026
-> Single OpenWebUI interface to multiple models and tools for employees · **Python + Docker**
-
----
-
-## Competitions
-
-- **YooKassa "Payment Agentization with MCP" hackathon** · finalist, December 2026 · 15 finalists per track out of 201 projects, project: Smetchik above
-- **All-Russian Student Cyber Battle by Innostage** · finalist, October 2026 · attacking side (Red Team), on-site final at Kazan Digital Week
-- **T1.GenII AI Olympiad** · finalist, spring 2025 · 50 finalists out of 2,500+ participants, algorithms and machine learning tasks
 
 ---
 
