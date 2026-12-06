@@ -98,8 +98,8 @@
 **Aikor** &nbsp;·&nbsp; Own project, private
 > AI search and chat over company documents on a local LLM, fully offline · **RAG + Qdrant** · Per-department access, user audit log, backups of every store · Document ingest sped up 30x
 
-**[Animoon](https://github.com/a3v4r/Animoon)** &nbsp;·&nbsp; Unofficial AniLiberty client, own project
-> App for Windows, Linux, macOS, Android and Android TV · **Tauri 2 + Vue 3 + TypeScript** · Watch-together with chat and friends on Yandex Cloud (Functions, WebSocket, YDB) · Auto-updates and CI builds for every platform
+**[Animoon](https://github.com/a3v4r/Animoon)** &nbsp;·&nbsp; AniLiberty client for desktop, Android and TV
+> Catalog, player and watch-together with chat · **Tauri 2 + Vue 3** · Server on Yandex Cloud · CI releases
 
 **[Matchdesk](https://github.com/a3v4r/Matchdesk)** &nbsp;·&nbsp; CS2 LAN tournament panel
 > CS2 server, plugins and matches run from the browser · **TypeScript + Next.js** · RCON · A university tournament was run on it
