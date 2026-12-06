@@ -1,74 +1,26 @@
-<div align="center">
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/hero-dark.svg"><img src="assets/en/hero-light.svg" width="100%" alt="Konstantin Suprun · Python developer · LLM · ML"></picture>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=C9D1D9&center=true&vCenter=true&width=600&lines=Konstantin+Suprun+%2F+aevar;Python+Developer+%C2%B7+LLM+%C2%B7+ML;Moscow%2C+Russia" alt="Typing SVG" />
+<p align="center"><a href="https://t.me/sprkon">Telegram</a> &nbsp;·&nbsp; <b>English</b> &nbsp;·&nbsp; <a href="https://github.com/a3v4r/a3v4r/blob/main/README.ru.md">Русский</a></p>
 
-<br/>
+### Hackathons & competitions
 
-[![Telegram](https://img.shields.io/badge/Telegram-@sprkon-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/sprkon)
+<p align="center">
+<a href="https://github.com/a3v4r/smetchik"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/event-1-dark.svg"><img src="assets/en/event-1-light.svg" width="33.33%" alt="YooKassa MCP hackathon, Finalist"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/event-2-dark.svg"><img src="assets/en/event-2-light.svg" width="33.33%" alt="Innostage Student Cyber Battle, Finalist"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/event-3-dark.svg"><img src="assets/en/event-3-light.svg" width="33.33%" alt="T1.GenII AI Olympiad, Finalist"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/event-4-dark.svg"><img src="assets/en/event-4-light.svg" width="33.33%" alt="Avito ML Cup 2026, Team of 3"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/event-5-dark.svg"><img src="assets/en/event-5-light.svg" width="33.33%" alt="Expedition Data Science, Team of 2"></picture><a href="https://github.com/a3v4r/GPTHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/event-6-dark.svg"><img src="assets/en/event-6-light.svg" width="33.33%" alt="True Tech Hack 2026, Team"></picture></a>
+</p>
 
-**English** &nbsp;·&nbsp; [Русский](https://github.com/a3v4r/a3v4r/blob/main/README.ru.md)
+### Projects
 
-</div>
+<p align="center">
+<a href="https://github.com/a3v4r/Animoon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-animoon-dark.svg"><img src="assets/en/project-animoon-light.svg" width="33.33%" alt="Animoon"></picture></a><a href="https://github.com/a3v4r/Matchdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-matchdesk-dark.svg"><img src="assets/en/project-matchdesk-light.svg" width="33.33%" alt="Matchdesk"></picture></a><a href="https://github.com/a3v4r/cs2_predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-cs2-predictor-dark.svg"><img src="assets/en/project-cs2-predictor-light.svg" width="33.33%" alt="cs2_predictor"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-fastapi-dark.svg"><img src="assets/en/project-fastapi-light.svg" width="50%" alt="FastAPI Production"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-aikor-dark.svg"><img src="assets/en/project-aikor-light.svg" width="50%" alt="Aikor"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/stack-dark.svg"><img src="assets/en/stack-light.svg" width="100%" alt="Stack: Python, FastAPI, PostgreSQL, Docker, nginx, GitHub Actions, Linux, PyTorch, LightGBM, pandas, NumPy, RAG, Qdrant"></picture>
+</p>
 
----
+<details>
+<summary>Text version</summary>
 
-## Core Expertise
-
-| Area | Focus | Tech Stack |
-|------|-------|------------|
-| **Backend & DevOps** | Production for FastAPI: zero-downtime deploys, backups, monitoring | FastAPI, PostgreSQL, Docker, nginx, GitHub Actions |
-| **AI & LLM** | RAG over company documents on local LLMs | RAG, Qdrant, local LLMs, Docker |
-| **ML & Data** | Ranking, computer vision, tabular models | PyTorch, LightGBM, pandas, NumPy |
-| **Game Servers** | CS2 tournament tooling, server plugins, RCON | TypeScript, Next.js, C# |
-
----
-
-## Stack
-
-<table>
-<tr>
-<td valign="top" width="33%">
-
-**Backend / DevOps**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![SQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-</td>
-<td valign="top" width="33%">
-
-**ML & Data**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-</td>
-<td valign="top" width="33%">
-
-**AI Specialized**
-
-![LLM](https://img.shields.io/badge/Local_LLM-4a4a4a?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG_Systems-FFD21E?style=flat-square)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
-![Nextjs](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-
-</td>
-</tr>
-</table>
-
----
-
-## Hackathons & Competitions
+### Hackathons & Competitions
 
 **[Smetchik](https://github.com/a3v4r/smetchik)** &nbsp;·&nbsp; YooKassa MCP hackathon, finalist, December 2026
 > Telegram AI agent for top-ups and refunds when an estimate changes mid-job · **YooKassa MCP** · GigaChat, Whisper · Python, aiogram
@@ -88,9 +40,7 @@
 **T1.GenII AI Olympiad** &nbsp;·&nbsp; Finalist, spring 2025
 > National AI olympiad by T1 · 50 finalists out of 2,500+ participants · On-site final in Dolgoprudny: algorithmic problems and **machine learning** tasks
 
----
-
-## Projects
+### Projects
 
 **FastAPI Production** &nbsp;·&nbsp; Client project, code is private
 > 2 app servers behind nginx · **PostgreSQL + PostGIS** · Zero-downtime deploys via GitHub Actions · Backups with ≤5 min data loss · Load test: 80 RPS at 0.03% errors · Server killed under load: 2 errors out of 38,000 requests
@@ -107,28 +57,4 @@
 **[cs2_predictor](https://github.com/a3v4r/cs2_predictor)** &nbsp;·&nbsp; CS2 match outcome prediction
 > ID3, C4.5 and CART written from scratch in **NumPy** · Compared against library models · Tests included
 
----
-
-## Stats
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=a3v4r&theme=github-dark-blue&hide_border=true&background=0d1117&date_format=j%20M%5B%20Y%5D&ring=4493F8&fire=4493F8&currStreakLabel=4493F8"/>
-
-</div>
-
-<div align="center">
-
-<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=a3v4r&theme=github_dark"/>
-&nbsp;
-<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=a3v4r&theme=github_dark"/>
-
-</div>
-
----
-
-<div align="center">
-
-*Python backend, LLM and ML · Open to internships and part-time roles*
-
-</div>
+</details>
