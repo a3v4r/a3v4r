@@ -70,39 +70,21 @@
 
 ## Hackathons & Competitions
 
-**[Smetchik](https://github.com/a3v4r/smetchik)** &nbsp;·&nbsp; Finalist, YooKassa "Payment Agentization with MCP" hackathon, December 2026
-> AI agent in Telegram for service businesses whose estimate changes mid-job · The contractor reports changes by text or voice, the agent checks them against the price list, gets the client's consent and, via **YooKassa MCP**, issues a top-up payment or a refund with a fiscal receipt · Integrator track: 15 finalists out of 201 projects across two tracks · **Python, aiogram, GigaChat, Whisper, SQLite**
-
-**Avito ML Cup 2026** &nbsp;·&nbsp; Personalized feed ranking, team
-> NDCG ranking · **LightGBM ranker + PyTorch sequence models** · My part: user-history networks and TabM, fed into the ranker and the final blend · Code goes public after the final
-
-**Expedition Data Science** &nbsp;·&nbsp; Archaeological sites on satellite imagery, team
-> Detection of hillforts and burial mounds on satellite and aerial images · **PyTorch** · Computer vision
-
-**[GPTHub](https://github.com/a3v4r/GPTHub)** &nbsp;·&nbsp; True Tech Hack 2026
-> Single OpenWebUI interface to multiple models and tools for employees · **Python + Docker**
-
-**All-Russian Student Cyber Battle by Innostage** &nbsp;·&nbsp; Finalist, October 2026, team
-> Attacking side (**Red Team**) · On-site final at Kazan Digital Week
-
-**T1.GenII AI Olympiad** &nbsp;·&nbsp; Finalist, spring 2025
-> National AI olympiad by T1 · 50 finalists out of 2,500+ participants · On-site final in Dolgoprudny: algorithmic problems and **machine learning** tasks
+- **YooKassa MCP hackathon**, finalist, December 2026: [Smetchik](https://github.com/a3v4r/smetchik), a Telegram AI agent for estimate top-ups and refunds
+- **Avito ML Cup 2026**, team: feed ranking. My part: PyTorch networks feeding a LightGBM ranker
+- **Expedition Data Science**: archaeological sites on satellite imagery
+- **True Tech Hack 2026**: [GPTHub](https://github.com/a3v4r/GPTHub), a single interface to multiple LLMs
+- **Innostage Student Cyber Battle**, finalist, October 2026, Red Team
+- **T1.GenII AI Olympiad**, finalist, spring 2025
 
 ---
 
 ## Projects
 
-**FastAPI Production** &nbsp;·&nbsp; Client project, code is private
-> 2 app servers behind nginx · **PostgreSQL + PostGIS** · Zero-downtime deploys via GitHub Actions · Backups with ≤5 min data loss · Load test: 80 RPS at 0.03% errors · Server killed under load: 2 errors out of 38,000 requests
-
-**Aikor** &nbsp;·&nbsp; Own project, private
-> AI search and chat over company documents on a local LLM, fully offline · **RAG + Qdrant** · Per-department access, user audit log, backups of every store · Document ingest sped up 30x
-
-**[Matchdesk](https://github.com/a3v4r/Matchdesk)** &nbsp;·&nbsp; CS2 LAN tournament panel
-> CS2 server, plugins and matches run from the browser · **TypeScript + Next.js** · RCON · A university tournament was run on it
-
-**[cs2_predictor](https://github.com/a3v4r/cs2_predictor)** &nbsp;·&nbsp; CS2 match outcome prediction
-> ID3, C4.5 and CART written from scratch in **NumPy** · Compared against library models · Tests included
+- **FastAPI production** (client project): 2 servers behind nginx, PostgreSQL, zero-downtime deploys, backups and monitoring
+- **Aikor**: search and chat over company documents on a local LLM (RAG, Qdrant)
+- **[Matchdesk](https://github.com/a3v4r/Matchdesk)**: CS2 LAN tournament panel, a university tournament was run on it
+- **[cs2_predictor](https://github.com/a3v4r/cs2_predictor)**: ID3, C4.5 and CART from scratch in NumPy, CS2 match prediction
 
 ---
 
