@@ -70,8 +70,8 @@
 
 ## Hackathons & Competitions
 
-**[Smetchik](https://github.com/a3v4r/smetchik)** &nbsp;·&nbsp; Finalist, YooKassa "Payment Agentization with MCP" hackathon, December 2026
-> AI agent in Telegram for service businesses whose estimate changes mid-job · The contractor reports changes by text or voice, the agent checks them against the price list, gets the client's consent and, via **YooKassa MCP**, issues a top-up payment or a refund with a fiscal receipt · Integrator track: 15 finalists out of 201 projects across two tracks · **Python, aiogram, GigaChat, Whisper, SQLite**
+**[Smetchik](https://github.com/a3v4r/smetchik)** &nbsp;·&nbsp; YooKassa MCP hackathon, finalist, December 2026
+> Telegram AI agent for top-ups and refunds when an estimate changes mid-job · **YooKassa MCP** · GigaChat, Whisper · Python, aiogram
 
 **Avito ML Cup 2026** &nbsp;·&nbsp; Personalized feed ranking, team
 > NDCG ranking · **LightGBM ranker + PyTorch sequence models** · My part: user-history networks and TabM, fed into the ranker and the final blend · Code goes public after the final
