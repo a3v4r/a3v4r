@@ -1,31 +1,27 @@
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/title-dark.svg"><img src="assets/ru/title-light.svg" width="100%" alt="Константин Супрун · Python-разработчик · LLM · ML"></picture>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/neon-hero-dark.svg"><img src="assets/ru/neon-hero-light.svg" width="100%" alt="Константин Супрун · Python-разработчик · LLM · ML"></picture>
 </p>
 
-<p><a href="https://t.me/sprkon">Telegram</a> &nbsp;·&nbsp; <a href="https://github.com/a3v4r">English</a> &nbsp;·&nbsp; <b>Русский</b></p>
+<p align="center"><a href="https://t.me/sprkon">Telegram</a> &nbsp;·&nbsp; <a href="https://github.com/a3v4r">English</a> &nbsp;·&nbsp; <b>Русский</b></p>
 
 ### Хакатоны и соревнования
 
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/timeline-dark.svg"><img src="assets/ru/timeline-light.svg" width="100%" alt="Хакатоны и соревнования"></picture>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/neon-events-dark.svg"><img src="assets/ru/neon-events-light.svg" width="100%" alt="Хакатоны и соревнования: Хакатон ЮKassa по MCP, Финалист, Дек 2026; Студенческая кибербитва Innostage, Финалист, Окт 2026; Олимпиада по ИИ «Т1.ГенИИ», Финалист, Весна 2025; Avito ML Cup 2026, Команда из 3, Ноя 2026; Экспедиция Data Science, Команда из 2, Окт-ноя 2026; True Tech Hack 2026, Команда, 2026"></picture>
 </p>
 
 <sub>Код: <a href="https://github.com/a3v4r/smetchik">Сметчик</a> · <a href="https://github.com/a3v4r/GPTHub">GPTHub</a></sub>
 
 ### Проекты
 
-<p>
-<a href="https://github.com/a3v4r/Animoon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/row-animoon-dark.svg"><img src="assets/ru/row-animoon-light.svg" width="100%" alt="Animoon"></picture></a>
-<a href="https://github.com/a3v4r/Matchdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/row-matchdesk-dark.svg"><img src="assets/ru/row-matchdesk-light.svg" width="100%" alt="Matchdesk"></picture></a>
-<a href="https://github.com/a3v4r/cs2_predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/row-cs2-predictor-dark.svg"><img src="assets/ru/row-cs2-predictor-light.svg" width="100%" alt="cs2_predictor"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/row-fastapi-dark.svg"><img src="assets/ru/row-fastapi-light.svg" width="100%" alt="Прод для FastAPI-бэкенда"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/row-aikor-dark.svg"><img src="assets/ru/row-aikor-light.svg" width="100%" alt="Aikor"></picture>
+<p align="center">
+<a href="https://github.com/a3v4r/Animoon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/neon-animoon-dark.svg"><img src="assets/ru/neon-animoon-light.svg" width="33.33%" alt="Animoon"></picture></a><a href="https://github.com/a3v4r/Matchdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/neon-matchdesk-dark.svg"><img src="assets/ru/neon-matchdesk-light.svg" width="33.33%" alt="Matchdesk"></picture></a><a href="https://github.com/a3v4r/cs2_predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/neon-cs2-predictor-dark.svg"><img src="assets/ru/neon-cs2-predictor-light.svg" width="33.33%" alt="cs2_predictor"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/neon-fastapi-dark.svg"><img src="assets/ru/neon-fastapi-light.svg" width="50%" alt="Прод для FastAPI-бэкенда"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/neon-aikor-dark.svg"><img src="assets/ru/neon-aikor-light.svg" width="50%" alt="Aikor"></picture>
 </p>
 
 ### Стек
 
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/stack-cols-dark.svg"><img src="assets/ru/stack-cols-light.svg" width="100%" alt="Стек: Python, FastAPI, PostgreSQL, Docker, nginx, GitHub Actions, Linux, PyTorch, LightGBM, pandas, NumPy, RAG, Qdrant"></picture>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/neon-stack-dark.svg"><img src="assets/ru/neon-stack-light.svg" width="100%" alt="Стек: Python, FastAPI, PostgreSQL, Docker, nginx, GitHub Actions, Linux, PyTorch, LightGBM, pandas, NumPy, RAG, Qdrant, локальные LLM"></picture>
 </p>
 
 <details>

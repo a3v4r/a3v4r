@@ -1,31 +1,27 @@
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/title-dark.svg"><img src="assets/en/title-light.svg" width="100%" alt="Konstantin Suprun · Python developer · LLM · ML"></picture>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/neon-hero-dark.svg"><img src="assets/en/neon-hero-light.svg" width="100%" alt="Konstantin Suprun · Python developer · LLM · ML"></picture>
 </p>
 
-<p><a href="https://t.me/sprkon">Telegram</a> &nbsp;·&nbsp; <b>English</b> &nbsp;·&nbsp; <a href="https://github.com/a3v4r/a3v4r/blob/main/README.ru.md">Русский</a></p>
+<p align="center"><a href="https://t.me/sprkon">Telegram</a> &nbsp;·&nbsp; <b>English</b> &nbsp;·&nbsp; <a href="https://github.com/a3v4r/a3v4r/blob/main/README.ru.md">Русский</a></p>
 
 ### Hackathons & competitions
 
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/timeline-dark.svg"><img src="assets/en/timeline-light.svg" width="100%" alt="Hackathons &amp; competitions"></picture>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/neon-events-dark.svg"><img src="assets/en/neon-events-light.svg" width="100%" alt="Hackathons &amp; competitions: YooKassa MCP hackathon, Finalist, Dec 2026; Innostage Student Cyber Battle, Finalist, Oct 2026; T1.GenII AI Olympiad, Finalist, Spring 2025; Avito ML Cup 2026, Team of 3, Nov 2026; Expedition Data Science, Team of 2, Oct-Nov 2026; True Tech Hack 2026, Team, 2026"></picture>
 </p>
 
 <sub>Code: <a href="https://github.com/a3v4r/smetchik">Smetchik</a> · <a href="https://github.com/a3v4r/GPTHub">GPTHub</a></sub>
 
 ### Projects
 
-<p>
-<a href="https://github.com/a3v4r/Animoon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/row-animoon-dark.svg"><img src="assets/en/row-animoon-light.svg" width="100%" alt="Animoon"></picture></a>
-<a href="https://github.com/a3v4r/Matchdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/row-matchdesk-dark.svg"><img src="assets/en/row-matchdesk-light.svg" width="100%" alt="Matchdesk"></picture></a>
-<a href="https://github.com/a3v4r/cs2_predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/row-cs2-predictor-dark.svg"><img src="assets/en/row-cs2-predictor-light.svg" width="100%" alt="cs2_predictor"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/row-fastapi-dark.svg"><img src="assets/en/row-fastapi-light.svg" width="100%" alt="FastAPI Production"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/row-aikor-dark.svg"><img src="assets/en/row-aikor-light.svg" width="100%" alt="Aikor"></picture>
+<p align="center">
+<a href="https://github.com/a3v4r/Animoon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/neon-animoon-dark.svg"><img src="assets/en/neon-animoon-light.svg" width="33.33%" alt="Animoon"></picture></a><a href="https://github.com/a3v4r/Matchdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/neon-matchdesk-dark.svg"><img src="assets/en/neon-matchdesk-light.svg" width="33.33%" alt="Matchdesk"></picture></a><a href="https://github.com/a3v4r/cs2_predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/neon-cs2-predictor-dark.svg"><img src="assets/en/neon-cs2-predictor-light.svg" width="33.33%" alt="cs2_predictor"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/neon-fastapi-dark.svg"><img src="assets/en/neon-fastapi-light.svg" width="50%" alt="FastAPI Production"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/neon-aikor-dark.svg"><img src="assets/en/neon-aikor-light.svg" width="50%" alt="Aikor"></picture>
 </p>
 
 ### Stack
 
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/stack-cols-dark.svg"><img src="assets/en/stack-cols-light.svg" width="100%" alt="Stack: Python, FastAPI, PostgreSQL, Docker, nginx, GitHub Actions, Linux, PyTorch, LightGBM, pandas, NumPy, RAG, Qdrant"></picture>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/neon-stack-dark.svg"><img src="assets/en/neon-stack-light.svg" width="100%" alt="Stack: Python, FastAPI, PostgreSQL, Docker, nginx, GitHub Actions, Linux, PyTorch, LightGBM, pandas, NumPy, RAG, Qdrant, local LLMs"></picture>
 </p>
 
 <details>
