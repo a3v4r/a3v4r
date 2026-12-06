@@ -15,17 +15,17 @@
 ### Projects
 
 <p>
-<a href="https://github.com/a3v4r/Animoon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-animoon-dark.svg"><img src="assets/en/project-animoon-light.svg" width="100%" alt="Animoon"></picture></a>
-<a href="https://github.com/a3v4r/Matchdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-matchdesk-dark.svg"><img src="assets/en/project-matchdesk-light.svg" width="100%" alt="Matchdesk"></picture></a>
-<a href="https://github.com/a3v4r/cs2_predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-cs2-predictor-dark.svg"><img src="assets/en/project-cs2-predictor-light.svg" width="100%" alt="cs2_predictor"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-fastapi-dark.svg"><img src="assets/en/project-fastapi-light.svg" width="100%" alt="FastAPI Production"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/project-aikor-dark.svg"><img src="assets/en/project-aikor-light.svg" width="100%" alt="Aikor"></picture>
+<a href="https://github.com/a3v4r/Animoon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/row-animoon-dark.svg"><img src="assets/en/row-animoon-light.svg" width="100%" alt="Animoon"></picture></a>
+<a href="https://github.com/a3v4r/Matchdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/row-matchdesk-dark.svg"><img src="assets/en/row-matchdesk-light.svg" width="100%" alt="Matchdesk"></picture></a>
+<a href="https://github.com/a3v4r/cs2_predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/row-cs2-predictor-dark.svg"><img src="assets/en/row-cs2-predictor-light.svg" width="100%" alt="cs2_predictor"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/row-fastapi-dark.svg"><img src="assets/en/row-fastapi-light.svg" width="100%" alt="FastAPI Production"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/row-aikor-dark.svg"><img src="assets/en/row-aikor-light.svg" width="100%" alt="Aikor"></picture>
 </p>
 
 ### Stack
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/stack-dark.svg"><img src="assets/en/stack-light.svg" width="100%" alt="Stack: Python, FastAPI, PostgreSQL, Docker, nginx, GitHub Actions, Linux, PyTorch, LightGBM, pandas, NumPy, RAG, Qdrant"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/stack-cols-dark.svg"><img src="assets/en/stack-cols-light.svg" width="100%" alt="Stack: Python, FastAPI, PostgreSQL, Docker, nginx, GitHub Actions, Linux, PyTorch, LightGBM, pandas, NumPy, RAG, Qdrant"></picture>
 </p>
 
 <details>

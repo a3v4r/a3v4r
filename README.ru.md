@@ -15,17 +15,17 @@
 ### Проекты
 
 <p>
-<a href="https://github.com/a3v4r/Animoon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/project-animoon-dark.svg"><img src="assets/ru/project-animoon-light.svg" width="100%" alt="Animoon"></picture></a>
-<a href="https://github.com/a3v4r/Matchdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/project-matchdesk-dark.svg"><img src="assets/ru/project-matchdesk-light.svg" width="100%" alt="Matchdesk"></picture></a>
-<a href="https://github.com/a3v4r/cs2_predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/project-cs2-predictor-dark.svg"><img src="assets/ru/project-cs2-predictor-light.svg" width="100%" alt="cs2_predictor"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/project-fastapi-dark.svg"><img src="assets/ru/project-fastapi-light.svg" width="100%" alt="Прод для FastAPI-бэкенда"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/project-aikor-dark.svg"><img src="assets/ru/project-aikor-light.svg" width="100%" alt="Aikor"></picture>
+<a href="https://github.com/a3v4r/Animoon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/row-animoon-dark.svg"><img src="assets/ru/row-animoon-light.svg" width="100%" alt="Animoon"></picture></a>
+<a href="https://github.com/a3v4r/Matchdesk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/row-matchdesk-dark.svg"><img src="assets/ru/row-matchdesk-light.svg" width="100%" alt="Matchdesk"></picture></a>
+<a href="https://github.com/a3v4r/cs2_predictor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/row-cs2-predictor-dark.svg"><img src="assets/ru/row-cs2-predictor-light.svg" width="100%" alt="cs2_predictor"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/row-fastapi-dark.svg"><img src="assets/ru/row-fastapi-light.svg" width="100%" alt="Прод для FastAPI-бэкенда"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/row-aikor-dark.svg"><img src="assets/ru/row-aikor-light.svg" width="100%" alt="Aikor"></picture>
 </p>
 
 ### Стек
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/stack-dark.svg"><img src="assets/ru/stack-light.svg" width="100%" alt="Стек: Python, FastAPI, PostgreSQL, Docker, nginx, GitHub Actions, Linux, PyTorch, LightGBM, pandas, NumPy, RAG, Qdrant"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ru/stack-cols-dark.svg"><img src="assets/ru/stack-cols-light.svg" width="100%" alt="Стек: Python, FastAPI, PostgreSQL, Docker, nginx, GitHub Actions, Linux, PyTorch, LightGBM, pandas, NumPy, RAG, Qdrant"></picture>
 </p>
 
 <details>
