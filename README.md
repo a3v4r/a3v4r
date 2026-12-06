@@ -1,5 +1,5 @@
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/header-dark.svg"><img src="assets/en/header-light.svg" width="100%" alt="Konstantin Suprun · Python developer · LLM · ML"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/title-dark.svg"><img src="assets/en/title-light.svg" width="100%" alt="Konstantin Suprun · Python developer · LLM · ML"></picture>
 </p>
 
 <p><a href="https://t.me/sprkon">Telegram</a> &nbsp;·&nbsp; <b>English</b> &nbsp;·&nbsp; <a href="https://github.com/a3v4r/a3v4r/blob/main/README.ru.md">Русский</a></p>
