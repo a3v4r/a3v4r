@@ -70,6 +70,9 @@
 
 ## Projects
 
+**[Smetchik](https://github.com/a3v4r/smetchik)** &nbsp;·&nbsp; Finalist, YooKassa "Payment Agentization with MCP" hackathon, December 2026
+> AI agent in Telegram for service businesses whose estimate changes mid-job · The contractor reports changes by text or voice, the agent checks them against the price list, gets the client's consent and, via **YooKassa MCP**, issues a top-up payment or a refund with a fiscal receipt · Integrator track: 15 finalists out of 201 projects across two tracks · **Python, aiogram, GigaChat, Whisper, SQLite**
+
 **FastAPI Production** &nbsp;·&nbsp; Client project, code is private
 > 2 app servers behind nginx · **PostgreSQL + PostGIS** · Zero-downtime deploys via GitHub Actions · Backups with ≤5 min data loss · Load test: 80 RPS at 0.03% errors · Server killed under load: 2 errors out of 38,000 requests
 
